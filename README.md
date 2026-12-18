@@ -1,16 +1,24 @@
-## Hi there 👋
+# Olá, eu sou o Yohan 👋
 
-<!--
-**YohanCodee/YohanCodee** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Analista de Dados Jr · Dev Lua/Backend · Bacharel em Ciência da Computação**
+🏠 Buscando vaga 100% remota
 
-Here are some ideas to get you started:
+Transformo dados em decisão (Power BI, SQL, Python) e construo scripts de servidor para jogos multiplayer (Lua, C++). Gosto de coisa que roda estável: backup antes de mexer, log que explica o erro e segurança desde o começo.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🔧 O que eu faço
+- 📊 Dashboards e análise de dados: Power BI, DAX, Power Query, Excel, SQL
+- 🐍 Automação e análise com Python
+- 🧩 Resources de servidor RedM/FiveM em Lua, com lógica no servidor e SQL
+- ⚙️ Mods em C++ (build de `.asi`, tradução PT-BR, balanceamento)
+- 🛡️ Mentalidade de segurança: curso de Hacker Ético (Kali Linux) e revisão anti-exploit
+
+## 🧰 Stack
+`Power BI` `SQL` `Python` `Excel` `Lua` `C++` `Git` `Linux` `PowerShell`
+
+## 🎓 Formação
+Bacharelado em Ciência da Computação (Anhembi Morumbi, 2026)
+Certificados: Python (Udemy e Data Science Academy), Hacker Ético com Kali Linux (Udemy)
+
+## 📫 Contato
+- LinkedIn: [linkedin.com/in/yohancunha](https://www.linkedin.com/in/yohancunha)
+- Inglês: intermediário
